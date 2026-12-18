@@ -1,0 +1,17 @@
+{
+  "name": "fnb-multi-outlet-daily-pnl-flash",
+  "displayName": "Thiết kế Báo cáo P&L nhanh hằng ngày cho chuỗi nhiều điểm bán F&B",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnb-multi-outlet-daily-pnl-flash",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế Báo cáo P&L nhanh hằng ngày cho chuỗi nhiều điểm bán F&B - Xây dựng mẫu Báo cáo Kết quả kinh doanh nhanh hằng ngày (Daily P&L Flash Report) dành | AI Skill F&B & Lưu trú",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnb-multi-outlet-daily-pnl-flash cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnb-multi-outlet-daily-pnl-flash"
+  ]
+}
